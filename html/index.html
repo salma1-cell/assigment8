@@ -1,0 +1,128 @@
+<html>
+<head>
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="../bootsrtap/bootstrap.min.css">
+    <link rel="stylesheet" href="../images/Screenshot 2026-07-03 172439.png">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="icon" type="image/png" href="../images/Screenshot 2026-07-03 172439.png" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar bg-body-tertiary">
+            <div class="container-fluid d-flex justify-content-between align-items-center">
+
+                <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                    <span class="brand-icon d-flex align-items-center justify-content-center">
+                        <img src="../images/Screenshot 2026-07-03 173836.png" alt="fork icon" class="brand-icon-img">
+                    </span>
+                    <span class="d-flex flex-column">
+                        <span class="brand-title">What's For Dinner</span>
+                        <span class="brand-subtitle">Your daily meal inspiration</span>
+                    </span>
+                </a>
+
+                <div class="d-flex align-items-center gap-3">
+                    <button class="icon-btn" type="button" aria-label="Bookmarks">
+                        <img src="../images/icons8-favorites-50.png" alt="Bookmarks">
+                    </button>
+                    <button class="icon-btn" type="button" aria-label="History">
+                        <img src="../images/icons8-clock-50.png" alt="History">
+                    </button>
+                    <button class="icon-btn" type="button" aria-label="Settings">
+                        <img src="../images/icons8-settings-50.png" alt="Settings">
+                    </button>
+                    <a href="#" class="avatar-link">
+                        <img src="../images/Screenshot 2026-07-03 174006.png" alt="User avatar" class="avatar-img">
+                    </a>
+                </div>
+
+            </div>
+        </nav>
+<!-- MAIN -->
+<div class="container py-5">
+
+   
+
+    <div class="recipe-card row g-0 mx-auto shadow rounded-4 overflow-hidden">
+
+        <!-- LEFT: IMAGE -->
+        <div class="col-md-5 position-relative p-0 recipe-img-col">
+            <img id="recipeImg" src="" alt="" class="recipe-img">
+
+            <div class="rating-badge position-absolute d-flex align-items-center gap-1 px-3 py-2 rounded-pill">
+                <i class="bi bi-star-fill text-warning"></i>
+                <span id="rating" class="fw-bold"></span>
+                <span id="reviews" class="text-muted small"></span>
+            </div>
+
+            <div class="stats-bar position-absolute bottom-0 start-0 end-0 m-3 rounded-4 p-3">
+                <div class="row text-center">
+                    <div class="col-4">
+                        <i class="bi bi-clock-fill text-warning"></i>
+                        <div class="small text-muted">Prep Time</div>
+                        <div id="prepTime" class="fw-bold"></div>
+                    </div>
+                    <div class="col-4">
+                        <i class="bi bi-fire text-danger"></i>
+                        <div class="small text-muted">Cook Time</div>
+                        <div id="cookTime" class="fw-bold"></div>
+                    </div>
+                    <div class="col-4">
+                        <i class="bi bi-people-fill text-primary"></i>
+                        <div class="small text-muted">Servings</div>
+                        <div id="servings" class="fw-bold"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT: CONTENT -->
+        <div class="col-md-7 p-4 p-lg-5 bg-white">
+
+            <div class="d-flex justify-content-between align-items-start">
+                <div>
+                    <span id="difficultyTag" class="badge rounded-pill me-2"></span>
+                    <span id="cuisineTag" class="badge tag-cuisine rounded-pill"></span>
+                </div>
+                <div class="d-flex gap-2">
+                    <button class="icon-square-btn"><i class="bi bi-bookmark-fill text-warning"></i></button>
+                    <button class="icon-square-btn"><i class="bi bi-share-fill text-warning"></i></button>
+                </div>
+            </div>
+
+            <h1 id="title" class="fw-bold mt-3 mb-1"></h1>
+            <p id="subtitle" class="text-muted"></p>
+
+            <div id="alertBox" class="alert-custom d-flex gap-3 p-3 rounded-3 my-4">
+                <i class="bi bi-exclamation-triangle-fill text-danger fs-5"></i>
+                <div>
+                    <div class="fw-bold text-danger">Extended Preparation Time</div>
+                    <div class="text-danger small">This recipe requires more than 45 minutes to prepare. Plan accordingly!</div>
+                </div>
+            </div>
+
+            <ul class="nav recipe-tabs mb-3">
+                <li class="nav-item"><a class="nav-link active" href="#" data-tab="ingredientsList"><i class="bi bi-list-check"></i> Ingredients</a></li>
+                <li class="nav-item"><a class="nav-link" href="#" data-tab="instructionsList"><i class="bi bi-journal-text"></i> Instructions</a></li>
+                <li class="nav-item"><a class="nav-link" href="#" data-tab="nutritionGrid"><i class="bi bi-pie-chart-fill"></i> Nutrition</a></li>
+                <li class="nav-item"><a class="nav-link" href="#" data-tab="tipsList"><i class="bi bi-lightbulb-fill"></i> Chef's Tips</a></li>
+            </ul>
+
+            <ul id="ingredientsList" class="tab-panel list-unstyled rounded-4 p-4 mb-0"></ul>
+            <ul id="instructionsList" class="tab-panel list-unstyled rounded-4 p-4 mb-0 d-none"></ul>
+            <div id="nutritionGrid" class="tab-panel row g-3 p-4 mb-0 d-none"></div>
+            <ul id="tipsList" class="tab-panel list-unstyled p-4 mb-0 d-none"></ul>
+
+        </div>
+        <div class="text-center mb-4">
+        <button id="randomBtn" class="btn-random">
+            <i class="bi bi-shuffle"></i> Try Another Recipe
+        </button>
+    </div>
+    </div> 
+</div>
+
+<script src="../js/index.js"></script>
+</body>
+</html>
